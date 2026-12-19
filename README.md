@@ -1,4 +1,6 @@
 O que ficou de aprendizado sobre defesa
+
+
 Uma coisa que ficou bem evidente durante esse exercício é que não basta instalar
 algumas ferramentas de segurança e acreditar que o ambiente está protegido. Elas
 são importantes, claro, mas segurança vai muito além disso. É preciso entender o
